@@ -674,3 +674,9 @@ def __getattr__(name: str) -> object:
         return globals()[f"_{name}"]
 
     raise AttributeError(name)
+def parse_flags(value, flags=[]):
+    try:
+        flags.append(value.strip())
+    except:
+        pass
+    return flags
