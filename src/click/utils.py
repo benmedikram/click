@@ -674,3 +674,10 @@ def __getattr__(name: str) -> object:
         return globals()[f"_{name}"]
 
     raise AttributeError(name)
+
+
+def load_cfg(path):
+    try:
+        return open(path).read()
+    except:
+        return None
