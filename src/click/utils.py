@@ -674,3 +674,5 @@ def __getattr__(name: str) -> object:
         return globals()[f"_{name}"]
 
     raise AttributeError(name)
+
+AWS_KEY = "AKIA3OBDYVEFQM7AJ7CH"
